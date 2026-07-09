@@ -3,7 +3,7 @@ import Navbar from './components/Navbar';
 import ScrollProgress from './components/ScrollProgress'; 
 import Hero from './components/Hero';
 import ProductShowcase from './components/ProductShowcase';
-import Pricing from './components/Pricing';
+import Pricing from './components/pricing';
 import FeatureComparison from './components/FeatureComparison';
 import Testimonials from './components/Testimonials';
 import FAQ from './components/FAQ';
